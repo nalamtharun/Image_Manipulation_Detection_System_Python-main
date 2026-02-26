@@ -1,0 +1,48 @@
+============================================================
+VIDEO FORENSICS ANALYSIS REPORT
+============================================================
+
+File: ForBiggerFun.mp4
+Overall Verdict: LIKELY AUTHENTIC
+
+------------------------------------------------------------
+METADATA:
+  File Path: C:/Users/aravi/Downloads/Image_Manipulation_Detection_System_Python-main/Image_Manipulation_Detection_System_Python-main/input/Video Analysis/ForBiggerFun.mp4
+  File Name: ForBiggerFun.mp4
+  File Size: 12.32 MB
+  Resolution: 1280x720
+  FPS: 23.98
+  Frame Count: 1440
+  Duration: 60.06 seconds
+  Codec: 875967080
+  Bitrate: 1720 kbps
+  Format: mov,mp4,m4a,3gp,3g2,mj2
+
+------------------------------------------------------------
+DETECTION RESULTS:
+
+1. Frame Duplication:
+   Status: NOT DETECTED
+   Percentage: 1.00%
+
+2. Inter-Frame Forgery:
+   Status: NOT DETECTED
+   Score: 2.04%
+
+3. Copy-Move Detection:
+   Status: NOT DETECTED
+   Percentage: 40.00%
+
+4. Double Compression:
+   Status: DETECTED
+   Confidence: 53.50%
+
+5. Noise Consistency:
+   Status: CONSISTENT
+   Score: 87.92
+
+6. Frame Rate Anomalies:
+   Status: NOT DETECTED
+   Score: 0.00%
+
+============================================================
